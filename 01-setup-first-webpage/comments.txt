@@ -1,0 +1,40 @@
+📍 HTML › Module 1: Setup & First Webpage › Step 3/3 — HTML Comments
+
+💡 આ કેમ જરૂરી છે?
+
+મોટા webpage માં ઘણા બધા tags હોય ત્યારે આપણને પોતાને કે બીજા developer ને યાદ રહે કે કયો ભાગ શેના માટે છે, તે માટે Comment (કોડમાં લખેલી નોંધ) વપરાય છે. વળી, કોઈ લાઇન ડિલીટ કર્યા વગર થોડી વાર છુપાવવી હોય ત્યારે પણ તે કામ લાગે છે.
+
+🧠 Logic & Dry Run
+
+Comment એ પુસ્તકના ખૂણામાં પેન્સિલથી લખેલી નોંધ જેવું છે — લખનારને મદદ કરે છે, પણ Browser તેને વાંચીને અવગણી નાખે છે.
+
+Browser જ્યારે <!-- અને --> ની વચ્ચે કંઈક જુએ ત્યારે શું થાય છે?
+
+Code ની લાઇન                    Browser શું કરે છે?                   Screen Output
+<!-- આજનું મેનુ -->	              <!-- થી --> સુધી બધું છોડી દે છે	     (કંઈ નહીં)
+<p>Masala Chai</p>              સામાન્ય paragraph તરીકે બતાવે છે	   Masala Chai
+<!-- <p>Cold Coffee</p> -->	    અંદરનો <p> tag પણ અવગણે છે	       (કંઈ નહીં)
+
+💻 Modern Code
+
+<!DOCTYPE html>
+<html>
+  <head><title>Tea Menu</title></head>
+  <body>
+    <!-- આજનું મેનુ -->
+    <p>Masala Chai</p>
+    <!-- <p>Cold Coffee</p> -->
+  </body>
+</html>
+
+Browser Output:
+
+Browser tab: Tea Menu
+
+Screen પર: Masala Chai (નોંધ અને Cold Coffee દેખાશે નહીં)
+
+⚠️ સામાન્ય ભૂલો
+
+અંતે --> બંધ કરવાનું ભૂલી જવું (દા.ત. <!-- menu): તેની નીચેનો આખો code પણ છુપાઈ જાય છે. Fix: હંમેશા <!-- થી શરૂ કરીને --> થી બંધ કરો.
+
+Comment માં પાસવર્ડ કે ખાનગી માહિતી લખવી: screen પર ન દેખાય, પણ કોઈ પણ વ્યક્તિ View Page Source કરીને વાંચી શકે છે. Fix: તેમાં ફક્ત સુરક્ષિત નોંધ જ લખો.
