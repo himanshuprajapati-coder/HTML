@@ -1,0 +1,47 @@
+📍 HTML › Module 2: Webpage Structure & Text › Step 3/5 — Void Elements (<br>, <hr>)
+
+💡 આ કેમ જરૂરી છે?
+
+અત્યાર સુધી આપણે એવા tags જોયા જેમાં અંદર લખાણ હોય અને બંધ કરવાનો tag (</p>) જોઈએ. પણ સરનામામાં નવી લીટી પાડવી હોય કે બે વિભાગ વચ્ચે આડી લીટી દોરવી હોય ત્યારે અંદર કોઈ લખાણ હોતું નથી. આવા ખાલી tags ને Void Elements કહેવાય છે.
+
+🧠 Logic & Dry Run
+
+HTML ફાઇલમાં તમે Enter દબાવીને નવી લીટી કરો તો પણ Browser બધા શબ્દોને એક જ લીટીમાં ભેગા કરી દે છે. ત્યાં Void Elements કામ લાગે છે — તેને કોઈ Closing tag હોતો નથી:
+
+Tag	    કામ	                            Browser શું કરે છે?
+<br>	Line Break (નવી લીટી)	         એ જ paragraph ની અંદર નીચેની લીટીમાં લઈ જાય
+<hr>	Horizontal Rule (આડી લીટી)	    બે વિષયોને અલગ પાડતી આડી રેખા દોરે
+
+Dry Run: <p>MG Road,<br>Ahmedabad</p> વાંચતાં Browser પહેલાં MG Road, બતાવે, <br> જોઈને તરત નીચેની લીટીમાં જાય, અને Ahmedabad લખે. પછી <hr> જોઈને આડી લીટી દોરે.
+
+💻 Modern Code
+
+<!DOCTYPE html>
+<html>
+  <head><title>Contact</title></head>
+  <body>
+    <h1>Tea Corner</h1>
+    <p>MG Road,<br>Ahmedabad</p>
+    <hr>
+    <p>Open daily: <strong>7 AM – 9 PM</strong></p>
+  </body>
+</html>
+
+Browser Output:
+
+Tea Corner (મોટું મથાળું)
+
+MG Road,
+
+Ahmedabad
+
+(એક આડી સીધી લીટી)
+
+Open daily: 7 AM – 9 PM
+
+⚠️ સામાન્ય ભૂલો
+
+<br> ની જેમ </br> અથવા </hr> લખવું: આ Void Elements છે, એટલે ખોટો closing tag લખવાથી HTML અમાન્ય બને છે. Fix: આધુનિક HTML5 માં ફક્ત <br> અને <hr> જ લખો.
+
+બે ફકરા વચ્ચે જગ્યા પાડવા વારંવાર <br><br><br> વાપરવું: આ ખરાબ આદત છે અને મોબાઇલ-લેપટોપ પર દેખાવ બગાડે છે. Fix: નવા ફકરા માટે <p> વાપરો; <br> ફક્ત સરનામા કે કવિતાની લીટી માટે જ રાખો.
+

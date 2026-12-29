@@ -1,0 +1,50 @@
+📍 HTML › Module 2: Webpage Structure & Text › Step 4/5 — HTML Entities
+
+💡 આ કેમ જરૂરી છે?
+
+ક્યારેક આપણે screen પર સીધું <p>, <, > કે © જેવું ખાસ ચિહ્ન બતાવવું હોય છે. પણ Browser તો < અને > જોતાં જ તેને HTML tag સમજીને છુપાવવાનો પ્રયત્ન કરે છે. આવા ચિહ્નોને સાદા અક્ષર તરીકે બતાવવા માટે HTML Entities વપરાય છે.
+
+🧠 Logic & Dry Run
+
+દરેક Entity & થી શરૂ થાય છે અને ; થી પૂરી થાય છે. Browser આ નાનો code વાંચીને તેની જગ્યાએ અસલી ચિહ્ન screen પર બતાવે છે.
+
+Entity Code	    Browser Output	        શેના માટે વપરાય?
+&lt;	            <	                Less than (<) અથવા tag બતાવવા
+&gt;	            >	                Greater than (>) અથવા tag બતાવવા
+&amp;	            &	                And (&) ચિહ્ન માટે
+&copy;	            ©	                Copyright ચિહ્ન માટે
+&nbsp;	     (એક ખાલી space)	       બે શબ્દો વચ્ચે વધારાની/ન તૂટતી space માટે
+
+(યાદ રાખવાની રીત: lt = less than, gt = greater than.)
+
+Dry Run: Learn &lt;p&gt; tag વાંચતાં Browser &lt; ને < અને &gt; ને > માં બદલે છે, એટલે screen પર Learn <p> tag દેખાય છે — તેને અસલી tag સમજીને છુપાવતું નથી.
+
+💻 Modern Code
+
+<!DOCTYPE html>
+<html>
+  <head><title>Price Info</title></head>
+  <body>
+    <p>Learn &lt;p&gt; tag for text.</p>
+    <p>5 &lt; 10 &amp; 10 &gt; 5</p>
+    <p>&copy; 2026 Tea Corner</p>
+  </body>
+</html>
+
+Browser Output:
+
+Browser tab: Price Info
+
+Screen પર:
+
+Learn <p> tag for text.
+
+5 < 10 & 10 > 5
+
+© 2026 Tea Corner
+
+⚠️ સામાન્ય ભૂલો
+
+અંતે ; ભૂલી જવું (દા.ત. &copy 2026): Browser ક્યારેક સાચું ચિહ્ન બતાવી દે છે, પણ તે અમાન્ય code છે અને બીજા અક્ષરો સાથે ભેગું થતાં બગડી શકે. Fix: દરેક Entity ના અંતે ; મૂકો (&copy;).
+
+આગળ & ભૂલીને ફક્ત lt; લખવું: તે screen પર સીધું lt; જ બતાવે છે. Fix: હંમેશા & થી શરૂ કરી ; થી બંધ કરો (&lt;).

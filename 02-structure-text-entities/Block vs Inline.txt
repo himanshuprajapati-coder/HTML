@@ -1,0 +1,40 @@
+📍 HTML › Module 2: Webpage Structure & Text › Step 5/5 — Block vs Inline Elements
+
+💡 આ કેમ જરૂરી છે?
+
+તમે જોયું હશે કે બે <p> લખીએ તો બંને અલગ લીટીમાં આવે છે, પણ એક જ વાક્યમાં <strong> અને <em> લખીએ તો તે બાજુ-બાજુમાં રહે છે. આ વર્તણૂકને Block-level અને Inline કહેવાય છે — webpage ની ગોઠવણી સમજવા આ ભેદ જાણવો ખૂબ જરૂરી છે.
+
+🧠 Logic & Dry Run
+
+નીચેના ચિત્રમાં બંનેનો તફાવત જુઓ: ડાબી બાજુના BLOCK-LEVEL (<div>, <h1>, <p>) screen ની આખી પહોળાઈ રોકે છે અને હંમેશા નવી લીટીથી શરૂ થાય છે. જમણી બાજુના INLINE (<em>, <strong>, <span>, અને ઉદાહરણ તરીકે <cite>) ફક્ત પોતાના લખાણ જેટલી જ જગ્યા રોકે છે અને બાજુ-બાજુમાં બેસે છે.
+
+પ્રકાર                જગ્યા કેટલી રોકે?             નવી લીટી?          ઉદાહરણ
+Block-level         ડાબેથી જમણે આખી લીટી       હા, હંમેશા          <h1>–<h6>, <p>, <div> (સાદું બોક્સ)
+Inline              ફક્ત પોતાના લખાણ જેટલી       ના, બાજુમાં જ      <strong>, <em>, <span> (વાક્યનો નાનો ભાગ)
+
+Dry Run: <div> અને <p> આવતાં જ Browser નવી લીટીથી શરૂઆત કરે છે, જ્યારે <p> ની અંદર આવતા <strong>, <em> અને <span> એક જ લીટીમાં સાથે ગોઠવાય છે.
+
+💻 Modern Code
+<!DOCTYPE html>
+<html>
+  <head><title>Tea Menu</title></head>
+  <body>
+    <div><h1>Tea Menu</h1></div>
+    <p>Hot <strong>Masala</strong> <em>Chai</em></p>
+    <p>Price: <span>Rs. 20</span></p>
+  </body>
+</html>
+
+Browser Output:
+
+Tea Menu (આખી પહોળાઈ, નવી લીટી)
+
+Hot Masala Chai (બધા શબ્દો એક જ લીટીમાં)
+
+Price: Rs. 20 (નવા <p> ના લીધે નીચેની લીટી; <span> લીટી તોડતું નથી)
+
+⚠️ સામાન્ય ભૂલો
+
+Inline ની અંદર Block element મૂકવો (દા.ત. <span><p>Hi</p></span>): આ અમાન્ય HTML છે અને layout બગડી શકે છે. Fix: હંમેશા Block ની અંદર Inline મૂકો (<p><span>Hi</span></p>).
+
+એક શબ્દ માટે <div> વાપરવું: <div> Block હોવાથી વાક્ય તૂટીને નવી લીટીમાં જતું રહે છે. Fix: અલગ વિભાગ માટે <div> અને એક જ લીટીના ભાગ માટે <span> વાપરો.

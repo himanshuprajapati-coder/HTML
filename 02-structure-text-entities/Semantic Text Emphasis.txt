@@ -1,0 +1,45 @@
+📍 HTML › Module 2: Webpage Structure & Text › Step 2/5 — Semantic Text Emphasis (<strong>, <em>)
+
+💡 આ કેમ જરૂરી છે?
+
+ફકરાની અંદર ક્યારેક કોઈ ખાસ શબ્દ પર ભાર મૂકવો હોય છે — જેમ કે કોઈ ચેતવણી અથવા ખાસ શબ્દ. ફક્ત દેખાવ બદલવાને બદલે HTML આપણને અર્થ સાથે ભાર મૂકવાના tags આપે છે, જે Browser અને Screen Reader બંને સમજી શકે.
+
+🧠 Logic & Dry Run
+
+આપણે <p> ની અંદર બીજો tag મૂકી શકીએ છીએ — તેને Nesting (એક tag ની અંદર બીજો tag) કહેવાય છે.
+
+Tag	        અર્થ (Meaning)	         Browser Output
+<strong>	ખૂબ મહત્ત્વનું / ચેતવણી	     ઘાટા (Bold) અક્ષર
+<em>	    ખાસ ભાર (Emphasis)	    ત્રાંસા (Italic) અક્ષર
+
+Browser <p>Do <strong>not</strong> forget your <em>ID card</em>.</p> વાંચે ત્યારે શું કરે?
+
+<p> થી સામાન્ય વાક્ય શરૂ કરે છે.
+
+<strong>not</strong> વાંચીને not ને ઘાટું બતાવે છે અને મહત્ત્વનું ગણે છે.
+
+<em>ID card</em> વાંચીને ID card ને ત્રાંસું બતાવે છે.
+
+</p> પર વાક્ય પૂરું કરે છે.
+
+💻 Modern Code
+<!DOCTYPE html>
+<html>
+  <head><title>Notice</title></head>
+  <body>
+    <h1>Exam Rule</h1>
+    <p>Do <strong>not</strong> forget your <em>ID card</em>.</p>
+  </body>
+</html>
+
+Browser Output:
+
+Exam Rule (મોટું મથાળું)
+
+Do not forget your ID card.
+
+⚠️ સામાન્ય ભૂલો
+
+જૂના <b> કે <i> tags વાપરવા: તે ફક્ત દેખાવ બદલે છે, અર્થ નથી બતાવતા. Fix: મહત્ત્વ માટે <strong> અને ભાર માટે <em> વાપરો.
+
+ખોટું Nesting કરવું (દા.ત. <p><strong>Hi</p></strong>): અંદર ખોલેલો tag પહેલાં બંધ ન થાય તો માળખું બગડે છે. Fix: જે tag છેલ્લે ખૂલ્યો તે પહેલાં બંધ કરો (<p><strong>Hi</strong></p>).
