@@ -1,0 +1,42 @@
+📍 HTML › Module 0: Setup અને પહેલું Webpage › Step 1/3 — Concept: HTML, Code Editor અને Browser Setup
+
+💡 આ કેમ જરૂરી છે?
+કોઈ પણ website બનાવવા માટે ત્રણ વસ્તુ સાથે મળીને કામ કરે છે:
+
+HTML એટલે website નું માળખું (skeleton) લખવાની ભાષા.
+
+Code Editor એટલે એવી જગ્યા (app કે software) જ્યાં આપણે code લખીએ છીએ.
+
+Browser (જેમ કે Chrome, Safari, Firefox) એટલે એ program જે આપણો code વાંચીને સુંદર webpage બનાવી બતાવે છે.
+
+આને રસોઈની જેમ સમજો: HTML file એ recipe છે, અને Browser એ રસોઈયો છે જે recipe વાંચીને તૈયાર વાનગી (webpage) screen પર પીરસે છે.
+
+🧠 Logic & Dry Run
+તમારો code webpage કેવી રીતે બને છે?
+
+તમે Code Editor માં સાદા text તરીકે code લખો છો અને ફાઇલને .html નામથી save કરો છો (જેમ કે index.html).
+
+તમે એ ફાઇલને Browser માં ખોલો છો.
+
+Browser ઉપરથી નીચે સુધી code વાંચે છે, angle brackets (`<` અને `>`) વાળા ખાસ નિર્દેશો — જેને HTML tags કહેવાય છે — તે છુપાવી દે છે, અને screen પર સાફ પરિણામ બતાવે છે.
+
+તમારો Setup (તમારી પાસે જે device હોય તે વાપરો):
+
+Laptop / Desktop: મફત VS Code (Visual Studio Code) install કરી શકો, અથવા તરત શરૂ કરવા browser માં codepen.io ખોલી શકો.
+
+Phone / Mobile: Android પર Spck Code Editor અથવા ફોનના browser માં [onecompiler.com/html](https://onecompiler.com/html) વાપરી શકો (તમે code અહીં chat માં પણ મોકલી શકો — હું ચકાસી આપીશ).
+
+💻 Modern Code
+એક નાની index.html ફાઇલની અંદરનો code આવો દેખાય છે:
+
+<!-- આ એક નાની HTML લાઇન છે -->
+<h1>Namaste, World!</h1>
+
+Browser Output:
+Screen પર `<h1>` કે `</h1>` દેખાશે નહીં — ફક્ત મોટા, ઘાટા અક્ષરે Namaste, World! લખેલું દેખાશે.
+
+⚠️ Common Mistakes
+
+ફાઇલને .txt (જેમ કે index.html.txt) તરીકે save કરી દેવી — આનાથી Browser webpage બનાવવાને બદલે સીધો code જ બતાવે છે. Fix: ફાઇલના નામના અંતે બરાબર .html જ રાખો.
+
+MS Word કે Notes app માં code લખવું — તેમાં છુપાયેલા formatting symbols code બગાડી નાખે છે. Fix: હંમેશા Code Editor જ વાપરો

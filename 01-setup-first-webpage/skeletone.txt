@@ -1,0 +1,43 @@
+📍 HTML › Module 1: Setup & First Webpage › Step 2/3 — HTML5 Page Skeleton
+
+💡 આ કેમ જરૂરી છે?
+
+જેમ એક ચિઠ્ઠીમાં કવર પર સરનામું હોય અને અંદર મુખ્ય સંદેશ હોય, તેમ દરેક અસલી webpage ને એક પાક્કું Skeleton (માળખું) જોઈએ છે. તેનાથી Browser સમજે છે કે કઈ માહિતી પડદા પાછળની છે અને કયું લખાણ screen પર બતાવવાનું છે.
+
+🧠 Logic & Dry Run
+
+નીચેના ચિત્રમાં HTML ફાઇલનું વૃક્ષ જેવું માળખું જુઓ: સૌથી ઉપર Document છે, તેની નીચે મુખ્ય html બોક્સ આવે છે, જે બે ભાગમાં વહેંચાય છે — head (જેમાં title હોય) અને body (જેમાં screen પર દેખાતા p જેવા tags હોય; ચિત્રમાં h1 અને a પણ ઉદાહરણ તરીકે છે, જે આપણે આગળ શીખીશું).
+
+Browser આ ફાઇલ ઉપરથી નીચે વાંચે ત્યારે શું થાય છે?
+
+<!DOCTYPE html> વાંચે → સમજે: "આ આધુનિક HTML5 ફાઇલ છે."
+
+<html> ખોલે → આખું webpage આની અંદર જ સમાશે.
+
+<head> વાંચે → તેની અંદરનું <title> Browser tab ના ઉપરના નામે બતાવે (મુખ્ય screen પર નહીં).
+
+<body> વાંચે → તેની અંદરનો <p> paragraph મુખ્ય screen પર બતાવે.
+
+💻 Modern Code
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My First Page</title>
+  </head>
+  <body>
+    <p>Hello, World!</p>
+  </body>
+</html>
+
+Browser Output:
+
+Browser tab નું નામ: My First Page
+
+Screen પર: Hello, World!
+
+⚠️ સામાન્ય ભૂલો
+
+Screen પર બતાવવાનું લખાણ (જેમ કે <p>) ભૂલથી <head> માં લખી દેવું: <head> ફક્ત page ની માહિતી માટે છે. Fix: જે કંઈ screen પર બતાવવું હોય તે હંમેશા <body> અને </body> ની વચ્ચે જ લખો.
+
+પહેલી લીટી <!DOCTYPE html> ભૂલી જવું: Browser જૂની રીતથી page બતાવી શકે છે. Fix: દરેક HTML ફાઇલની સૌથી પહેલી લીટી <!DOCTYPE html> રાખો (તેને closing tag હોતો નથી).
