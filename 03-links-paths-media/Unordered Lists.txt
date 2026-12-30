@@ -1,0 +1,39 @@
+📍 HTML › Module 3: Links, Images & Lists › Step 4/5 — Unordered Lists (<ul>)
+
+💡 આ કેમ જરૂરી છે?
+
+જ્યારે તમારે કોઈ યાદી બતાવવી હોય જેમાં ક્રમ (1, 2, 3) મહત્ત્વનો નથી — જેમ કે નાસ્તાનું મેનૂ કે ખરીદીની વસ્તુઓ — ત્યારે દરેક વસ્તુ માટે અલગ <p> લખવાને બદલે Unordered List (બુલેટ પોઇન્ટ્સવાળી યાદી) વાપરવી યોગ્ય છે. તેનાથી webpage સાફ દેખાય છે અને Screen Reader ને પણ ખબર પડે છે કે આ એક યાદી છે.
+
+🧠 Logic & Dry Run
+
+Unordered List માં બે tags જોડીમાં કામ કરે છે — એક Parent (બોક્સ) અને અંદર Child (વસ્તુઓ):
+
+Tag	        પૂરું નામ	              કામ
+<ul>	     Unordered List	        આખી બુલેટ યાદીનું મુખ્ય Container
+<li>	     List Item	            યાદીની અંદરની દરેક અલગ વસ્તુ
+
+Dry Run: Browser જ્યારે <ul> જુએ, ત્યારે તે સમજે છે કે હવે બુલેટ પોઇન્ટ્સની યાદી શરૂ થઈ. પછી અંદર જેટલા <li>...</li> મળે, દરેકને નવી લીટીમાં આગળ કાળા ટપકા (•) સાથે ગોઠવી દે છે. (નોંધ: <ul> અને <li> બંને Block-level elements છે.)
+
+💻 Modern Code
+<!DOCTYPE html>
+<html lang="en">
+  <head><title>Snacks</title></head>
+  <body>
+    <ul>
+      <li>Masala Chai</li>
+      <li>Samosa</li>
+    </ul>
+  </body>
+</html>
+
+Browser Output:
+
+Masala Chai
+
+Samosa
+
+⚠️ સામાન્ય ભૂલો
+
+<ul> ની અંદર <li> વગર સીધું લખાણ મૂકવું (<ul>Samosa</ul>): આ અમાન્ય HTML છે અને બુલેટ પોઇન્ટ યોગ્ય રીતે નથી આવતું. Fix: <ul> ની અંદર દરેક વસ્તુને હંમેશા <li>...</li> માં જ મૂકો.
+
+<ul> વગર એકલા <li> લખી દેવા: તેનાથી યાદીનું માળખું તૂટી જાય છે. Fix: <li> ને હંમેશા <ul>...</ul> ની અંદર જ રાખો.

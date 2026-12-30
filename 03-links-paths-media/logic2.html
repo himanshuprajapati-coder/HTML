@@ -1,0 +1,37 @@
+<!-- 🧪 Mini Logic Check — Module 3 › Step 2/5: Opening Links in a New Tab (target="_blank")
+
+(Theory / Logic) નીચેની HTML લિંક ધ્યાનથી જુઓ:
+<a href="https://github.com" target="blank">GitHub</a>
+
+આ લિંકમાં બે ખામીઓ છે:
+
+(a) target="blank" માં કઈ નાની નિશાની ખૂટે છે, અને તે ન લખવાથી Browser માં શું ફરક પડે?
+
+(b) બહારની વેબસાઇટ નવા tab માં ખોલતી વખતે તમારા મૂળ page ની Security માટે કયો વધારાનો Attribute સાથે ઉમેરવો જોઈએ?
+
+(Practical Logic) એક નાના Coding Tools page માટે આખું HTML5 webpage લખો જેમાં નીચેની વિગતો હોય:
+
+Browser tab (<title>): Coding Tools
+
+<body> ની અંદર એક <div> બોક્સમાં:
+
+મુખ્ય મથાળું (<h1>): Free Coding Tools
+
+એક paragraph (<p>): Practice code on GitHub. — જેમાં ફક્ત GitHub પર ક્લિક કરતાં [https://github.com](https://github.com) નવા tab માં અને સુરક્ષિત રીતે ખૂલે (પૂર્ણવિરામ . લિંકની બહાર રાખજો!)
+
+Code સાથે ૧–૨ લીટીમાં તમારું logic પણ લખો (તમે લિંકમાં કયા ત્રણ Attributes વાપર્યા અને કેમ). -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Tools</title>
+</head>
+<body>
+    <div>
+        <h1>Free Coding Tools</h1>
+        <p>Practice code on <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+    </div>
+</body>
+</html>

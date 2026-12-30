@@ -1,0 +1,38 @@
+📍 HTML › Module 3: Links, Images & Lists › Step 2/5 — Opening Links in a New Tab (target="_blank")
+
+💡 આ કેમ જરૂરી છે?
+
+સામાન્ય <a> લિંક પર ક્લિક કરવાથી એ જ tab માં નવી વેબસાઇટ ખૂલી જાય છે અને તમારું પોતાનું webpage બંધ થઈ જાય છે. જ્યારે બહારની વેબસાઇટની લિંક આપવી હોય ત્યારે તમારું page ખુલ્લું રાખીને લિંકને નવા tab માં ખોલવી જરૂરી હોય છે.
+
+🧠 Logic & Dry Run
+
+એક જ <a> tag ની અંદર space છોડીને એકથી વધુ Attributes લખી શકાય છે:
+
+Attribute	                    કામ
+href="..."	                    કયા URL પર જવું
+target="_blank"	                લિંકને નવા browser tab માં ખોલવી
+rel="noopener noreferrer"	    નવા tab થી તમારા મૂળ page ની Security જાળવવી
+
+Dry Run: Browser આ ત્રણેય Attributes વાંચીને screen પર સામાન્ય લિંક જ બતાવે છે. પણ યૂઝર ક્લિક કરે ત્યારે તમારું page પહેલા tab માં જ ખુલ્લું રહે છે અને બહારની વેબસાઇટ બીજા નવા tab માં સુરક્ષિત રીતે ખૂલે છે.
+
+💻 Modern Code
+<!DOCTYPE html>
+<html lang="en">
+  <head><title>News</title></head>
+  <body>
+    <h1>Daily Links</h1>
+    <p>Read <a href="https://www.wikipedia.org" target="_blank" rel="noopener noreferrer">Wikipedia</a>.</p>
+  </body>
+</html>
+
+Browser Output:
+
+Daily Links (મોટું મથાળું)
+
+Read Wikipedia. (ક્લિક કરતાં તમારું page ખુલ્લું રહેશે અને Wikipedia નવા tab માં ખૂલશે)
+
+⚠️ સામાન્ય ભૂલો
+
+આગળનું underscore (_) ભૂલીને target="blank" લખવું: તેનાથી દરેક વખતે નવું tab નથી ખૂલતું, પણ blank નામના એક જ tab માં લિંક બદલાયા કરે છે. Fix: હંમેશા target="_blank" જ લખો.
+
+target="_blank" સાથે rel="noopener noreferrer" ભૂલી જવું: બહારની અજાણી સાઇટ માટે સુરક્ષાની ખામી રહી શકે. Fix: બહારની લિંક નવા tab માં ખોલતી વખતે હંમેશા બંને સાથે વાપરો.

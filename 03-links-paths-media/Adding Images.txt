@@ -1,0 +1,41 @@
+📍 HTML › Module 3: Links, Images & Lists › Step 3/5 — Adding Images (<img> tag)
+
+💡 આ કેમ જરૂરી છે?
+
+કોઈ પણ વેબસાઇટ ફક્ત લખાણથી કંટાળાજનક લાગે છે — ફોટા, લોગો કે પ્રોડક્ટનાં ચિત્રો મૂકવાથી webpage આકર્ષક અને સમજવામાં સરળ બને છે. HTML માં ચિત્ર ઉમેરવા <img> tag વપરાય છે.
+
+🧠 Logic & Dry Run
+
+<br> અને <hr> ની જેમ <img> પણ એક Void Element છે — એટલે તેને કોઈ Closing tag હોતો નથી. તેને કામ કરવા માટે બે જરૂરી Attributes જોઈએ છે:
+
+ભાગ	                કામ
+<img>	            ચિત્ર મૂકવાનો Void Element (કોઈ </img> નથી)
+src="..."	        Source — ચિત્રની ફાઇલનું નામ (દા.ત. chai.jpg) અથવા પૂરું URL
+alt="..."	        Alternative Text — ચિત્ર ન ખૂલે ત્યારે દેખાતું લખાણ, અને Screen Reader / SEO માટે ચિત્રનું વર્ણન    
+
+Dry Run: Browser જ્યારે <img src="chai.jpg" alt="Hot Masala Chai"> વાંચે, ત્યારે પહેલાં src માં આપેલું ચિત્ર શોધીને screen પર બતાવે છે. જો ઇન્ટરનેટ બંધ હોય કે ફાઇલનું નામ ખોટું હોય, તો Browser તૂટેલા ફોટાના નિશાન સાથે alt માં લખેલું વર્ણન બતાવી દે છે.
+
+💻 Modern Code
+<!DOCTYPE html>
+<html lang="en">
+  <head><title>Tea Photo</title></head>
+  <body>
+    <h1>Masala Chai</h1>
+    <img src="chai.jpg" alt="Hot cup of Masala Chai">
+    <p>Freshly brewed every morning.</p>
+  </body>
+</html>
+
+Browser Output:
+
+Masala Chai (મોટું મથાળું)
+
+(જો chai.jpg ફાઇલ મળે તો મસાલા ચા નો ફોટો દેખાય; ન મળે તો Hot cup of Masala Chai લખાણ દેખાય)
+
+Freshly brewed every morning.
+
+⚠️ સામાન્ય ભૂલો
+
+<img> પછી </img> લખવું: આ Void Element છે, એટલે ખોટો closing tag લખવાથી HTML અમાન્ય બને છે. Fix: ફક્ત <img src="..." alt="..."> જ લખો.
+
+alt Attribute ભૂલી જવું અથવા ખાલી/અર્થહીન રાખવું (alt="photo"): ફોટો ન ખૂલે ત્યારે યૂઝરને કંઈ સમજાતું નથી અને Screen Reader / SEO ને નુકસાન થાય છે. Fix: હંમેશા ચિત્રમાં શું છે તેનું ટૂંકું, સ્પષ્ટ વર્ણન alt માં લખો.

@@ -1,0 +1,45 @@
+📍 HTML › Module 3: Links, Images & Lists › Step 1/5 — Hyperlinks (<a> tag)
+
+💡 આ કેમ જરૂરી છે?
+
+અત્યાર સુધી આપણું webpage એક બંધ રૂમ જેવું હતું — આપણે ફક્ત લખાણ વાંચી શકતા હતા, બીજા page પર જઈ શકતા નહોતા. ઇન્ટરનેટની અસલી તાકાત એક page પરથી બીજા page પર જવાની છે, જે Hyperlink (ક્લિક કરી શકાય તેવી લિંક) થી શક્ય બને છે.
+
+🧠 Logic & Dry Run
+
+લિંક બનાવવા માટે Anchor tag (<a>) વપરાય છે. પણ Browser ને કેવી રીતે ખબર પડે કે ક્લિક કર્યા પછી ક્યાં જવું? તેના માટે tag ની અંદર Attribute (વધારાની માહિતી આપવાનો ગુણધર્મ) લખાય છે — અહીં આપણે href વાપરીએ છીએ, જેમાં વેબસાઇટનું પૂરું સરનામું (URL) મૂકવામાં આવે છે.
+
+<a href="[https://www.google.com](https://www.google.com)">Google</a> ના ૪ ભાગ સમજો:
+
+ભાગ	            કામ
+<a>	            લિંકની શરૂઆત (Anchor tag)
+href="..."	    કયા URL પર જવું તેની માહિતી (Attribute)
+Google	        Link Text — જે screen પર દેખાય અને ક્લિક થાય
+</a>	        લિંકનો અંત
+
+Dry Run: Browser આ code વાંચે ત્યારે screen પર ફક્ત Google શબ્દ વાદળી અક્ષરે અને નીચે લીટી (underline) સાથે બતાવે છે. યૂઝર તેના પર ક્લિક કરે એટલે Browser તરત href ના URL પર લઈ જાય છે. (નોંધ: <a> એ Inline element છે, એટલે તે વાક્યની વચ્ચે જ રહે છે.)
+
+💻 Modern Code
+
+<!DOCTYPE html>
+<html lang="en">
+  <head><title>My Links</title></head>
+  <body>
+    <h1>Useful Websites</h1>
+    <p>Search on <a href="https://www.google.com">Google</a>.</p>
+    <p>Read info on <a href="https://www.wikipedia.org">Wikipedia</a>.</p>
+  </body>
+</html>
+
+Browser Output:
+
+Useful Websites (મોટું મથાળું)
+
+Search on Google (વાદળી અને underline — ક્લિક કરતાં Google ખૂલે).
+
+Read info on Wikipedia (વાદળી અને underline — ક્લિક કરતાં Wikipedia ખૂલે).
+
+⚠️ સામાન્ય ભૂલો
+
+https:// ભૂલીને ફક્ત href="[www.google.com](https://www.google.com)" લખવું: Browser તેને વેબસાઇટ નહીં, પણ તમારા કમ્પ્યુટરની ફાઇલ સમજી લેશે અને લિંક નહીં ખૂલે. Fix: બહારની વેબસાઇટ માટે હંમેશા https:// થી શરૂ થતું પૂરું URL લખો.
+
+href નો spelling ખોટો લખવો (herf) અથવા tags વચ્ચે લખાણ ખાલી રાખવું (<a href="..."></a>): લિંક કામ નહીં કરે અથવા screen પર ક્લિક કરવા કંઈ દેખાશે નહીં. Fix: હંમેશા href="..." સાચું લખો અને વચ્ચે સ્પષ્ટ Link Text મૂકો.
