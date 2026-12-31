@@ -1,0 +1,61 @@
+<!-- 🧪 Mini Logic Check — Module 4 › Step 1/5: Core Page Landmarks (<header>, <main>, <footer>)
+
+(Theory / Logic) નીચેનો HTML code ધ્યાનથી જુઓ:
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Bakery</title>
+    <header><h1>Fresh Bakery</h1></header>
+  </head>
+  <body>
+    <main><p>Hot bread daily.</p></main>
+    <main><p>Special cakes on Sunday.</p></main>
+    <footer><p>&copy; 2026 Fresh Bakery</p></footer>
+  </body>
+</html>
+
+આ code માં બે ભૂલો છે:
+
+(a) <header> ક્યાં લખાઈ ગયું છે, અને ખરેખર તે ક્યાં હોવું જોઈએ?
+
+(b) <body> ની અંદર <main> બાબતે કયો નિયમ તૂટ્યો છે, અને તેનાથી Screen Reader ને શું મુશ્કેલી પડે?
+
+(Practical Logic) એક નાના Yoga Studio પેજ માટે આખું HTML5 webpage લખો (<div> ને બદલે <header>, <main>, <footer> વાપરીને):
+
+Browser tab (<title>): Peace Yoga
+
+<header> માં: મુખ્ય મથાળું (<h1>) — Peace Yoga Studio
+
+<main> માં:
+
+એક <p>: Join our morning & evening batch. (અહીં & માટે યોગ્ય HTML Entity વાપરો અને ફક્ત morning પર italic/emphasis મૂકો)
+
+એક Unordered List (<ul>) જેમાં ૨ વસ્તુઓ હોય: Pranayama અને Meditation
+
+<footer> માં: એક <p> — © 2026 Peace Yoga | Visit Yoga Guide. (અહીં © માટે યોગ્ય HTML Entity વાપરો અને ફક્ત Yoga Guide પર ક્લિક કરતાં [https://www.yogajournal.com](https://www.yogajournal.com) નવા tab માં સુરક્ષિત રીતે ખૂલે — પૂર્ણવિરામ . લિંકની બહાર રાખજો!)
+
+સાથે ૧–૨ લીટીમાં તમારું logic પણ લખો (<div> ને બદલે <header>, <main>, <footer> વાપરવાનો મુખ્ય ફાયદો શું). -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peace Yoga</title>
+</head>
+<body>
+    <header>
+        <h1>Peace Yoga Studio</h1>
+    </header>
+    <main>
+        <p>Join our <em>morning</em> &amp; evening batch.</p>
+        <ul>
+            <li>Pranayama</li>
+            <li>Meditation</li>
+        </ul>
+    </main>
+    <footer>
+        <p>&copy; 2026 Peace Yoga | Visit <a href="https://www.yogajournal.com" target="_blank" rel="noopener noreferrer">Yoga Guide</a>.</p>
+    </footer>
+</body>
+</html>

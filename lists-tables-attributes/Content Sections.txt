@@ -1,0 +1,43 @@
+📍 HTML › Module 4: Semantic HTML & Tables › Step 3/5 — Content Sections (<section>)
+
+💡 આ કેમ જરૂરી છે?
+
+એક જ <main> ની અંદર ઘણી વાર અલગ-અલગ વિષયોના ભાગ હોય છે — જેમ કે હોટલની વેબસાઇટ પર About Us, Special Menu અને Timings. જો બધું ભેગું મૂકી દઈએ કે સાદા <div> માં રાખીએ, તો Browser, SEO અને Screen Reader ને ખબર નથી પડતી કે એક વિષય ક્યાં પૂરો થયો અને નવો ક્યાંથી શરૂ થયો. તેના માટે <section> વપરાય છે.
+
+🧠 Logic & Dry Run
+
+<section> એ Block-level Semantic બોક્સ છે જે એક જ વિષય સાથે જોડાયેલી સામગ્રીને સાથે રાખે છે:
+
+Tag	        ક્યારે વાપરશો?
+<section>	જ્યારે <main> ની અંદર અલગ વિષયનો વિભાગ હોય અને તેનું પોતાનું મથાળું (<h2> / <h3>) હોય
+<div>	    જ્યારે ફક્ત ડિઝાઇન/ગોઠવણ માટે સાદું બોક્સ જોઈએ (જેનો કોઈ અલગ વિષય કે મથાળું ન હોય)
+
+Dry Run: Browser માં <section> સાદા બોક્સની જેમ જ ઉપરથી નીચે દેખાય છે. પણ પડદા પાછળ Search Engine અને Screen Reader આખા પેજની સ્વચ્છ અનુક્રમણિકા (outline) બનાવી લે છે — જેમ પુસ્તકના અલગ-અલગ પ્રકરણો!
+
+💻 Modern Code (આ ભાગ <body> ની અંદર મૂકાય)
+<main>
+  <section>
+    <h2>About Us</h2>
+    <p>Serving fresh chai since 2010.</p>
+  </section>
+  <section>
+    <h2>Special Menu</h2>
+    <p>Masala Chai and Bun Maska.</p>
+  </section>
+</main>
+
+Browser Output:
+
+About Us (પહેલા <section> નું મથાળું)
+
+Serving fresh chai since 2010.
+
+Special Menu (બીજા <section> નું મથાળું)
+
+Masala Chai and Bun Maska.
+
+⚠️ સામાન્ય ભૂલો
+
+મથાળા (<h2>/<h3>) વગર દરેક જગ્યાએ <div> ની જેમ <section> વાપરવું: જો તે વિભાગનો કોઈ અલગ વિષય જ ન હોય તો <section> નો અર્થ જળવાતો નથી. Fix: જે વિભાગને સ્પષ્ટ મથાળું આપી શકાય ત્યાં જ <section> વાપરો.
+
+<main> હટાવીને સીધા <section> મૂકી દેવા: તેનાથી પેજનો મુખ્ય Landmark ખોવાઈ જાય છે. Fix: પહેલાં <main> રાખો અને તેની અંદર <section> ગોઠવો.

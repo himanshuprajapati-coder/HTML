@@ -1,0 +1,42 @@
+📍 HTML › Module 4: Semantic HTML & Tables › Step 1/5 — Core Page Landmarks (<header>, <main>, <footer>)
+
+💡 આ કેમ જરૂરી છે?
+
+અત્યાર સુધી આપણે પેજનાં વિભાગો માટે સાદું <div> વાપરતા હતા. પણ <div> નો પોતાનો કોઈ અર્થ નથી — Google (SEO) કે Screen Reader ને ખબર નથી પડતી કે પેજનો મથાળાનો ભાગ કયો, મુખ્ય સામગ્રી કઈ અને નીચેનો ફૂટર કયો. અર્થવાળા tags ને Semantic HTML કહેવાય છે, જે પેજને સ્વચ્છ અને SEO-friendly બનાવે છે.
+
+🧠 Logic & Dry Run
+
+આજે આપણે પેજના ત્રણ મુખ્ય Landmark tags (<header>, <main>, <footer>) શીખીએ છીએ (બાકીના <nav>, <section>, <article> આગળના steps માં આવશે).
+
+Tag	            અર્થ અને કામ
+<header>	    પેજનો સૌથી ઉપરનો ભાગ — લોગો, સાઇટનું નામ કે મુખ્ય મથાળું
+<main>	        પેજની અસલી મુખ્ય સામગ્રી — આખા પેજમાં ફક્ત એક જ વાર આવે
+<footer>	    પેજનો સૌથી નીચેનો ભાગ — copyright (&copy;), સંપર્ક કે નીચેની લિંક્સ
+
+Dry Run: Browser માં આ ત્રણેય <div> ની જેમ જ Block-level (ઉપરથી નીચે અલગ વિભાગ) તરીકે દેખાય છે — કોઈ ખાસ રંગ કે બોર્ડર નથી આવતી. પણ પડદા પાછળ Browser, SEO અને Screen Reader તરત પેજનો સાચો અર્થ સમજી જાય છે.
+
+💻 Modern Code
+
+<!DOCTYPE html>
+<html lang="en">
+  <head><title>Chai Corner</title></head>
+  <body>
+    <header><h1>Chai Corner</h1></header>
+    <main><p>Fresh Masala Chai every day.</p></main>
+    <footer><p>&copy; 2026 Chai Corner</p></footer>
+  </body>
+</html>
+
+Browser Output:
+
+Chai Corner (ઉપરનો <header> વિભાગ)
+
+Fresh Masala Chai every day. (વચ્ચેનો <main> વિભાગ)
+
+© 2026 Chai Corner (નીચેનો <footer> વિભાગ)
+
+⚠️ સામાન્ય ભૂલો
+
+<head> અને <header> માં ગૂંચવણ કરવી: <head> માં tab નું <title> જેવી છુપાયેલી માહિતી હોય છે, જ્યારે <header> હંમેશા <body> ની અંદર screen પર દેખાતા મથાળા માટે હોય છે. Fix: <header> ને હંમેશા <body> ની અંદર જ લખો.
+
+એક જ પેજમાં એકથી વધુ <main> વાપરવા: તેનાથી Screen Reader ગૂંચવાય છે કે મુખ્ય ભાગ કયો. Fix: દરેક પેજમાં <main> ફક્ત એક જ વાર રાખો.

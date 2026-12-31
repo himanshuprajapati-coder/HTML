@@ -1,0 +1,69 @@
+<!-- 🧪 Mini Logic Check — Module 4 › Step 2/5: Navigation (<nav>)
+
+(Theory / Logic) નીચેનો HTML code ધ્યાનથી જુઓ:
+<header>
+  <h1>Tech Blog</h1>
+  <nav>
+    <a href="https://techblog.in">Home</a>
+    <a href="https://techblog.in/news">News</a>
+  </nav>
+</header>
+<main>
+  <p>Read more on <nav><a href="https://www.wikipedia.org" target="_blank" rel="noopener noreferrer">Wikipedia</a></nav>.</p>
+</main>
+
+આ code માં બે સુધારા કરવાની જરૂર છે:
+
+(a) <main> ના <p> ની અંદર આવેલી Wikipedia લિંકની આસપાસ <nav> મૂકવું કેમ ખોટું ગણાય?
+
+(b) <header> ના <nav> ની અંદર છૂટા <a> મૂકવાને બદલે કયા બે List tags ની અંદર લિંક્સ ગોઠવવી જોઈએ, અને તેનાથી Screen Reader ને શું ફાયદો થાય?
+
+(Practical Logic) એક નાના Coffee Shop પેજ માટે આખું HTML5 webpage લખો જેમાં નીચેની બધી વિગતો હોય:
+
+Browser tab (<title>): Brew Cafe
+
+<header> ની અંદર:
+
+મુખ્ય મથાળું (<h1>): Brew Cafe
+
+એક Navigation મેનૂ (<nav>) જેમાં <ul> અને <li> ની અંદર ૨ લિંક્સ હોય:
+
+Home (લિંક: [https://brewcafe.in](https://brewcafe.in))
+
+Menu (લિંક: [https://brewcafe.in/menu](https://brewcafe.in/menu))
+
+<main> ની અંદર:
+
+એક <p>: Fresh coffee & snacks daily. (અહીં & માટે યોગ્ય HTML Entity વાપરો અને ફક્ત Fresh coffee પર સૌથી વધુ મહત્ત્વ — bold/important — આપો)
+
+<footer> ની અંદર:
+
+એક <p>: © 2026 Brew Cafe (અહીં © માટે યોગ્ય HTML Entity વાપરો)
+
+Code સાથે ૧–૨ લીટીમાં તમારું logic પણ લખો (મેનૂ માટે <div> ને બદલે <nav> અને તેની અંદર <ul>–<li> કેમ વાપર્યા). -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Cafe</title>
+</head>
+<body>
+    <header>
+        <h1>Brew Cafe</h1>
+        <nav>
+            <ul>
+                <li><a href="https://brewcafe.in">Home</a></li>
+                <li><a href="https://brewcafe.in/menu">Menu</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <p><strong>Fresh coffee</strong> &amp; snacks daily.</p>
+    </main>
+    <footer>
+        <p>&copy; 2026 Brew Cafe</p>
+    </footer>
+</body>
+</html>

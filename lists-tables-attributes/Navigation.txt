@@ -1,0 +1,41 @@
+📍 HTML › Module 4: Semantic HTML & Tables › Step 2/5 — Navigation (<nav>)
+
+💡 આ કેમ જરૂરી છે?
+
+દરેક વેબસાઇટની ઉપર (કે નીચે) Home, Menu, About, Contact જેવી મુખ્ય લિંક્સનું મેનૂ (Navigation Bar) હોય છે. જો તેને સાદા <div> માં મૂકીએ તો Browser કે Screen Reader ને ખબર નથી પડતી કે આ સાઇટનું મુખ્ય મેનૂ છે. તેના માટે Semantic HTML માં ખાસ <nav> tag વપરાય છે.
+
+🧠 Logic & Dry Run
+
+<nav> એ Navigation નું ટૂંકું રૂપ છે અને Block-level container છે. તે મોટે ભાગે <header> ની અંદર મૂકાય છે, અને તેની અંદર આપણે Module 3 માં શીખેલા <ul>, <li> અને <a> નો ઉપયોગ કરીને મેનૂની લિંક્સ ગોઠવીએ છીએ:
+
+માળખું (બહારથી અંદર)	            કામ
+<nav>	                           Browser અને Screen Reader ને કહે છે: "આ મુખ્ય મેનૂ છે"
+<ul> અને <li>	                   બધી લિંક્સને એક વ્યવસ્થિત યાદીમાં ગોઠવે છે
+<a>	                               દરેક મેનૂ આઇટમને ક્લિકેબલ લિંક બનાવે છે
+
+Dry Run: Browser જ્યારે <nav> વાંચે, ત્યારે screen પર સાદી બુલેટવાળી લિંક્સની યાદી જ બતાવે છે (ડિઝાઇન પછી CSS થી બને છે). પણ પડદા પાછળ Screen Reader યૂઝરને સીધો વિકલ્પ આપે છે કે તેઓ મેનૂ વાંચી શકે અથવા સીધા <main> પર કૂદી શકે.
+
+💻 Modern Code (આ ભાગ <body> ની અંદર મૂકાય)
+<header>
+  <h1>Chai Corner</h1>
+  <nav>
+    <ul>
+      <li><a href="https://chaicorner.in">Home</a></li>
+      <li><a href="https://chaicorner.in/menu">Menu</a></li>
+    </ul>
+  </nav>
+</header>
+
+Browser Output:
+
+Chai Corner (મોટું મથાળું)
+
+• Home (ક્લિકેબલ લિંક)
+
+• Menu (ક્લિકેબલ લિંક)
+
+⚠️ સામાન્ય ભૂલો
+
+પેજની દરેક નાની-મોટી લિંકને <nav> માં મૂકવી (જેમ કે <p> ની વચ્ચે આવતી એકાદ લિંક): <nav> ફક્ત મુખ્ય મેનૂ માટે જ હોય છે, દરેક લિંક માટે નહીં. Fix: <p> ની અંદર સાદી લિંક સીધી <a> થી જ રાખો; <nav> ફક્ત મુખ્ય Navigation લિંક્સ માટે વાપરો.
+
+<nav> ની અંદર <ul>–<li> વગર છૂટા <a> મૂકવા: તેનાથી Screen Reader ને મેનૂમાં કેટલી લિંક્સ છે તે સ્પષ્ટ સમજાતું નથી. Fix: સારી Semantic આદત તરીકે <nav> માં <ul> અને <li> ની અંદર જ <a> લિંક્સ મૂકો.
