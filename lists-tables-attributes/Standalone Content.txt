@@ -1,0 +1,35 @@
+📍 HTML › Module 4: Semantic HTML & Tables › Step 4/5 — Standalone Content (<article>)
+
+💡 આ કેમ જરૂરી છે?
+
+વેબસાઇટ પર ઘણી વાર એવો ભાગ હોય છે જે પોતાની જાતે સંપૂર્ણ હોય — જેમ કે એક Blog Post, News Story, કે કોઈ Product Review. તેને બીજી વેબસાઇટ કે સોશિયલ મીડિયા પર અલગથી શેર કરીએ તો પણ તેનો પૂરો અર્થ સમજાય. આવી સ્વતંત્ર સામગ્રી ઓળખાવવા <article> વપરાય છે.
+
+🧠 Logic & Dry Run
+
+<article> એ Block-level Semantic બોક્સ છે. ઘણી વાર <section> અને <article> વચ્ચે ગૂંચવણ થાય છે — તેનો સાદો ફરક આ રહ્યો:
+
+Tag	        અર્થ (સાદી કસોટી)	                                    ઉદાહરણ
+<article>	પેજમાંથી બહાર કાઢીને અલગ મૂકો તો પણ પૂરો અર્થ નીકળે	        News report, Blog post, User review
+<section>	પેજનો એક વિષયવાર ભાગ, જે આખા પેજનો હિસ્સો હોય	        About Us, Timings, Contact Info
+
+Dry Run: Browser માં <article> પણ <section> ની જેમ જ સાદા બોક્સ તરીકે ઉપરથી નીચે દેખાય છે. પણ Google (SEO) અને Screen Reader તેને એક સ્વતંત્ર લેખ કે પોસ્ટ તરીકે ઓળખે છે. (નોંધ: એક <section> ની અંદર એકથી વધુ <article> પણ મૂકી શકાય — જેમ કે Latest News <section> ની અંદર બે અલગ સમાચારના <article>.)
+
+💻 Modern Code (આ ભાગ <body> ની અંદર મૂકાય)
+<main>
+  <article>
+    <h2>Monsoon Health Tips</h2>
+    <p>Drink warm water and eat fresh food.</p>
+  </article>
+</main>
+
+Browser Output:
+
+Monsoon Health Tips (સ્વતંત્ર <article> નું મથાળું)
+
+Drink warm water and eat fresh food.
+
+⚠️ સામાન્ય ભૂલો
+
+દરેક નાના <p> કે Timings જેવા ભાગ માટે <article> વાપરવું: Open 9 AM to 6 PM એકલું અલગથી કોઈ પૂરો લેખ નથી બનતો. Fix: જે સામગ્રી પોતાની જાતે સ્વતંત્ર અર્થ ધરાવે ત્યાં જ <article> વાપરો; બાકી વિષયવાર ભાગ માટે <section> રાખો.
+
+<article> ની અંદર મથાળું (<h2>/<h3>) ભૂલી જવું: તેનાથી Screen Reader ને ખબર નથી પડતી કે આ લેખ શેના વિશે છે. Fix: દરેક <article> માં સ્પષ્ટ મથાળું મૂકો.

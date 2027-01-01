@@ -1,0 +1,82 @@
+<!-- આગળના Step પર જતા પહેલાં ચાલો Content Sections (<section>) નો નાનો Mini Logic Check કરી લઈએ! (શાંતિથી એક-એક મુદ્દો વાંચીને જવાબ આપજો 😊)
+
+🧪 Mini Logic Check — Module 4 › Step 3/5: Content Sections (<section>)
+
+(Theory / Logic) નીચેનો HTML code ધ્યાનથી જુઓ:
+
+<body>
+  <header>
+    <h1>City Library</h1>
+  </header>
+  <section>
+    <h2>New Books</h2>
+    <p>Science and history books arrived.</p>
+  </section>
+  <section>
+    <p>Open from 9 AM to 6 PM.</p>
+  </section>
+</body>
+
+આ code માં બે ખામીઓ છે:
+
+(a) બંને <section> સીધા <body> માં મૂકી દીધા છે — તેમની બહાર કયો મહત્ત્વનો Landmark tag ખૂટે છે, અને તેના વગર શું નુકસાન થાય?
+
+(b) બીજા <section> (Open from 9 AM to 6 PM.) માં કઈ જરૂરી વસ્તુ ખૂટે છે? અને જો ફક્ત ડિઝાઇન કે સાદી ગોઠવણ માટે બોક્સ બનાવવું હોય (જેનો અલગ વિષય કે મથાળું ન હોય), તો <section> ને બદલે કયો tag વાપરવો જોઈએ?
+
+(Practical Logic) એક નાના Fitness Gym પેજ માટે આખું HTML5 webpage લખો જેમાં નીચેની બધી વિગતો હોય:
+
+Browser tab (<title>): FitZone Gym
+
+<header> ની અંદર:
+
+મુખ્ય મથાળું (<h1>): FitZone Gym
+
+<main> ની અંદર બે અલગ <section> બનાવો:
+
+પહેલા <section> માં:
+
+પેટા-મથાળું (<h2>): Programs
+
+એક Unordered List (<ul>) જેમાં ૨ વસ્તુઓ હોય: Cardio & Running (અહીં & માટે યોગ્ય HTML Entity વાપરો) અને Strength Training
+
+બીજા <section> માં:
+
+પેટા-મથાળું (<h2>): Timings
+
+એક <p>: Open daily from 6 AM to 9 PM. (અહીં ફક્ત 6 AM to 9 PM પર સૌથી વધુ મહત્ત્વ — bold/important — આપો)
+
+<footer> ની અંદર:
+
+એક <p>: © 2026 FitZone Gym (અહીં © માટે યોગ્ય HTML Entity વાપરો)
+
+સાથે ૧–૨ લીટીમાં તમારું logic પણ લખો (<main> ની અંદર બંને વિભાગ માટે <div> ને બદલે <section> કેમ વાપર્યું). -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone Gym</title>
+</head>
+<body>
+    <header>
+        <h1>FitZone Gym</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Programs</h2>
+            <ul>
+                <li>Cardio &amp; Running</li>
+                <li>Strength Training</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Timings</h2>
+            <p>Open daily from <strong>6 AM to 9 PM</strong>.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 FitZone Gym</p>
+    </footer>
+</body>
+</html>
